@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>البحث في الخطوط - مَصْدَر</title>
+    <meta name="description" content="ابحث في آلاف الخطوط العربية والعالمية من أفضل المصادر">
+    <link rel="stylesheet" href="main.css">
+    <link rel="stylesheet" href="fonts.css">
+    <!-- خطوط جوجل الأساسية -->
+    <link href="https://fonts.googleapis.com/css2?family=Amiri&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Lateef&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Scheherazade+New&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Mirza&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- الهيدر -->
+    <header class="header">
+        <nav class="nav">
+            <div class="logo">
+                <a href="index.html" style="text-decoration: none; color: inherit;">
+                    <h1>🔍 مَصْدَر</h1>
+                </a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="backgrounds.html">الخلفيات</a></li>
+                <li><a href="fonts.html" class="active">الخطوط</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- محتوى الصفحة -->
+    <main class="fonts-page">
+        <div class="container">
+            <!-- عنوان الصفحة -->
+            <div class="page-header">
+                <h2>🔤 البحث في الخطوط</h2>
+                <p>ابحث في آلاف الخطوط العربية والعالمية من أفضل المصادر</p>
+                
+                <!-- شريط البحث -->
+                <div class="search-box">
+                    <input type="text" id="fontSearch" placeholder="🔍 ابحث عن أي خط... مثال: خط عربي، خط انجليزي">
+                    <button onclick="searchFonts()">بحث</button>
+                </div>
+            </div>
+
+            <!-- الإعلان العلوي -->
+            <div class="ad-container">
+                <div class="ad-unit">مساحة إعلانية - الخطوط</div>
+            </div>
+
+            <!-- عوامل التصفية -->
+            <div class="filters">
+                <div class="filter-buttons">
+                    <button class="filter-btn active" onclick="filterFonts('all')">الكل</button>
+                    <button class="filter-btn" onclick="filterFonts('arabic')">عربية</button>
+                    <button class="filter-btn" onclick="filterFonts('english')">إنجليزية</button>
+                    <button class="filter-btn" onclick="filterFonts('decorative')">زخرفية</button>
+                    <button class="filter-btn" onclick="filterFonts('islamic')">إسلامية</button>
+                    <button class="filter-btn" onclick="filterFonts('modern')">حديثة</button>
+                </div>
+                
+                <!-- مصادر الخطوط -->
+                <div class="source-filters">
+                    <label>المصادر:</label>
+                    <label><input type="checkbox" name="font-source" value="google" checked> Google Fonts</label>
+                    <label><input type="checkbox" name="font-source" value="fontspace" checked> Font Space</label>
+                    <label><input type="checkbox" name="font-source" value="dafont" checked> DaFont</label>
+                </div>
+            </div>
+
+            <!-- معرض الخطوط -->
+            <div class="fonts-container">
+                <div id="fontsLoading" class="loading">
+                    <div class="spinner">🔍</div>
+                    <p>جاري البحث في المصادر العالمية...</p>
+                </div>
+                
+                <div id="fontsGrid" class="fonts-grid">
+                    <!-- الخطوط سيتم إضافتها هنا -->
+                </div>
+            </div>
+
+            <!-- الإعلان السفلي -->
+            <div class="ad-container">
+                <div class="ad-unit">مساحة إعلانية - أسفل المعرض</div>
+            </div>
+        </div>
+    </main>
+
+    <!-- الفوتر -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 مَصْدَر - محرك البحث الشامل. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+    <!-- السكريبتات -->
+    <script src="apis-config.js"></script>
+    <script src="font-manager.js"></script>
+    <script src="fonts.js"></script>
+</body>
+</html>

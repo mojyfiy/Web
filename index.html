@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مَصْدَر - محرك البحث الشامل</title>
+    <meta name="description" content="محرك بحث شامل للخطوط العربية والخلفيات الإسلامية - ابحث عن أي خط أو صورة">
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+    <!-- الهيدر -->
+    <header class="header">
+        <nav class="nav">
+            <div class="logo">
+                <h1>🔍 مَصْدَر</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">الرئيسية</a></li>
+                <li><a href="backgrounds.html">الخلفيات</a></li>
+                <li><a href="fonts.html">الخطوط</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- قسم البحث الرئيسي -->
+    <section class="hero">
+        <div class="hero-content">
+            <h2>ابحث عن <span class="highlight">أي خط أو صورة</span></h2>
+            <p>محرك بحث شامل يبحث في آلاف المصادر العالمية</p>
+            
+            <!-- شريط البحث الموحد -->
+            <div class="universal-search">
+                <div class="search-container">
+                    <input type="text" id="mainSearch" placeholder="🔍 اكتب ما تبحث عنه... مثال: خط عربي، خلفية مسجد، إسلامي">
+                    <select id="searchType">
+                        <option value="all">كل النتائج</option>
+                        <option value="fonts">الخطوط فقط</option>
+                        <option value="images">الصور فقط</option>
+                        <option value="arabic">عربي فقط</option>
+                    </select>
+                    <button onclick="performUniversalSearch()">بحث شامل</button>
+                </div>
+            </div>
+
+            <!-- الإحصائيات -->
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="number">200,000+</span>
+                    <span class="label">خط عربي وعالمي</span>
+                </div>
+                <div class="stat">
+                    <span class="number">10M+</span>
+                    <span class="label">صورة وخلفية</span>
+                </div>
+                <div class="stat">
+                    <span class="number">50+</span>
+                    <span class="label">مصدر عالمي</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- الإعلان -->
+    <div class="ad-container">
+        <div class="ad-unit">مساحة إعلانية</div>
+    </div>
+
+    <!-- التصنيفات السريعة -->
+    <section class="quick-categories">
+        <div class="container">
+            <h3>التصنيفات الشائعة</h3>
+            <div class="categories-grid">
+                <div class="category-card" onclick="quickSearch('خط عربي')">
+                    <div class="category-icon">🔤</div>
+                    <h4>خطوط عربية</h4>
+                    <p>خطوط قرآنية، تقليدية، حديثة</p>
+                </div>
+                <div class="category-card" onclick="quickSearch('خلفية إسلامية')">
+                    <div class="category-icon">🕌</div>
+                    <h4>خلفيات إسلامية</h4>
+                    <p>مساجد، آيات، زخارف</p>
+                </div>
+                <div class="category-card" onclick="quickSearch('خط انجليزي')">
+                    <div class="category-icon">🇺🇸</div>
+                    <h4>خطوط إنجليزية</h4>
+                    <p>خطوط عالمية متنوعة</p>
+                </div>
+                <div class="category-card" onclick="quickSearch('خلفية طبيعة')">
+                    <div class="category-icon">🌄</div>
+                    <h4>خلفيات طبيعة</h4>
+                    <p>مناظر، جبال، أنهار</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- الفوتر -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 مَصْدَر - محرك البحث الشامل. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+    <script src="apis-config.js"></script>
+    <script src="home.js"></script>
+</body>
+</html>

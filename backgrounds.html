@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الخلفيات الإسلامية - مَصْدَر</title>
+    <meta name="description" content="مجموعة واسعة من الخلفيات الإسلامية عالية الجودة لصناع المحتوى">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/gallery.css">
+</head>
+<body>
+    <!-- الهيدر -->
+    <header class="header">
+        <nav class="nav">
+            <div class="logo">
+                <a href="index.html" style="text-decoration: none; color: inherit;">
+                    <h1>📚 مَصْدَر</h1>
+                </a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="backgrounds.html" class="active">الخلفيات</a></li>
+                <li><a href="fonts.html">الخطوط</a></li>
+                <li><a href="quran-clips.html">مقاطع القرآن</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- محتوى الصفحة -->
+    <main class="gallery-page">
+        <div class="container">
+            <!-- عنوان الصفحة -->
+            <div class="page-header">
+                <h2>🎨 الخلفيات الإسلامية</h2>
+                <p>اختر من مجموعة واسعة من الخلفيات عالية الجودة المناسبة للمحتوى الديني</p>
+            </div>
+
+            <!-- الإعلان العلوي -->
+            <div class="ad-container">
+                <div class="ad-unit">مساحة إعلانية - الخلفيات</div>
+            </div>
+
+            <!-- عوامل التصفية -->
+            <div class="filters">
+                <div class="search-box">
+                    <input type="text" id="searchInput" placeholder="ابحث في الخلفيات...">
+                    <button onclick="searchBackgrounds()">🔍</button>
+                </div>
+                <div class="filter-buttons">
+                    <button class="filter-btn active" onclick="filterBackgrounds('all')">الكل</button>
+                    <button class="filter-btn" onclick="filterBackgrounds('mosque')">مساجد</button>
+                    <button class="filter-btn" onclick="filterBackgrounds('nature')">طبيعة</button>
+                    <button class="filter-btn" onclick="filterBackgrounds('islamic')">إسلامية</button>
+                    <button class="filter-btn" onclick="filterBackgrounds('abstract')">مجردة</button>
+                </div>
+            </div>
+
+            <!-- معرض الخلفيات -->
+            <div class="gallery-container">
+                <div id="loadingSpinner" class="loading">جاري تحميل الخلفيات...</div>
+                <div id="galleryGrid" class="gallery-grid">
+                    <!-- الخلفيات سيتم إضافتها هنا بالجافاسكريبت -->
+                </div>
+                <div id="loadMoreContainer" class="load-more-container">
+                    <button id="loadMoreBtn" class="btn btn-primary" onclick="loadMoreBackgrounds()">
+                        تحميل المزيد
+                    </button>
+                </div>
+            </div>
+
+            <!-- الإعلان السفلي -->
+            <div class="ad-container">
+                <div class="ad-unit">مساحة إعلانية - أسفل المعرض</div>
+            </div>
+        </div>
+    </main>
+
+    <!-- الفوتر -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 مَصْدَر. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+    <!-- السكريبتات -->
+    <script src="js/config/apis-config.js"></script>
+    <script src="js/modules/background-manager.js"></script>
+    <script src="js/pages/backgrounds.js"></script>
+</body>
+</html>
